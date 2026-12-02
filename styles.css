@@ -5,9 +5,9 @@
   --teal: #0e6b65;
   --teal-dark: #0c5451;
   --mint: #c6e7dc;
-  --paper: #f7f7f3;
+  --paper: #f2e8d5;
   --white: #fff;
-  --line: #dedfd9;
+  --line: #d8cbb5;
   --serif: Georgia, "Times New Roman", serif;
   --sans: "DM Sans", "Segoe UI", sans-serif;
   --display: "Manrope", "Segoe UI", sans-serif;
@@ -44,7 +44,7 @@ a:focus-visible, button:focus-visible { outline: 3px solid #16877c; outline-offs
 
 .section-wrap { width: min(1190px, calc(100% - 96px)); margin: 0 auto; }
 
-.site-header { position: sticky; top: 0; z-index: 10; background: rgba(247, 247, 243, .95); backdrop-filter: blur(14px); }
+.site-header { position: sticky; top: 0; z-index: 10; background: rgba(242, 232, 213, .95); backdrop-filter: blur(14px); }
 .header-inner {
   width: min(1360px, calc(100% - 96px));
   height: 82px;
@@ -101,7 +101,7 @@ h1, h2, h3, p { margin-top: 0; }
 .floating-note > span:last-child { color: #43645f; font-size: 10px; line-height: 1.4; }
 .hero-decoration { position: absolute; top: -3px; left: -12px; color: #c6d9d3; font: italic 80px/1 var(--serif); }
 
-.trust-strip { overflow: hidden; background: #e8eee8; }
+.trust-strip { overflow: hidden; background: #e8ddc8; }
 .trust-inner { width: min(1130px, calc(100% - 96px)); min-height: 74px; margin: 0 auto; display: flex; align-items: center; justify-content: space-between; gap: 16px; color: #53645f; font-size: 10px; font-weight: 600; letter-spacing: 1.1px; text-transform: uppercase; }
 .strip-star { color: var(--teal); font-size: 15px; }
 
@@ -169,8 +169,8 @@ h1, h2, h3, p { margin-top: 0; }
 .orbit-one { width: 400px; height: 400px; top: -185px; right: -40px; }
 .orbit-two { width: 280px; height: 280px; top: -125px; right: 20px; }
 
-.site-footer { background: #e9ece6; }
-.footer-main { min-height: 110px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid #d5dad3; }
+.site-footer { background: #e8ddc8; }
+.footer-main { min-height: 110px; display: flex; align-items: center; justify-content: space-between; gap: 20px; border-bottom: 1px solid #d5c8b2; }
 .brand-footer { font-size: 21px; }
 .footer-main > p { margin: 0; color: #53615c; font: italic 14px var(--serif); }
 .footer-links { display: flex; align-items: center; gap: 25px; color: #4c5d61; font-size: 10px; font-weight: 600; }
